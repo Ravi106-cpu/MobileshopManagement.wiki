@@ -1,0 +1,2 @@
+Welcome to the MobileshopManagement wiki!
+This software is working offline, it is full based on .Net C# programming language. You can use to this software for your college or university of major project that is based on c# as like our project for this software of full code comment me or you can connect me with us on my email id : rkprajapati347686@gamil.com. In this software to you can manage stock, customer, selling and buying record and etc. This software of password and username is : username : bcadays and password is : pass. 
